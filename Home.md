@@ -3,6 +3,7 @@ Cheat sheet for skill demos.
 **Frontend** Create a new React component and render it
 
 ```
+  //You would render this in another component with <HelloWorld />
   function HelloWorld(){
     return <>
       <p>Hello World</p>
@@ -13,6 +14,10 @@ Cheat sheet for skill demos.
 **Frontend** Make a "stateful" component
 
 ```
+  //Put this up with your imports
+  import * as React from "react"
+
+  //Put this down near your other components
   function ClickCounter(){
     let [count, setCount] = React.useState(0)
 
