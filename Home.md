@@ -1,5 +1,15 @@
 Cheat sheet for skill demos.
 
+**Frontend** Create a new React component and render it
+
+```
+  function HelloWorld(){
+    return <>
+      <p>Hello World</p>
+    <>
+  }
+```
+
 **Frontend** Make a "stateful" component
 
 ```
