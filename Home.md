@@ -11,6 +11,18 @@ Cheat sheet for skill demos.
   }
 ```
 
+**Frontend** Make a component that takes props.  Render it twice with different props.
+
+```
+  //To render this, write something like:
+  //  <HelloPerson name="Bob"/> or <HelloPerson name="Alice"/>
+  function HelloPerson(props){
+    return <>
+      <p>Hello: {props.name}</p>
+    <>
+  }
+```
+
 **Frontend** Make a "stateful" component
 
 ```
@@ -29,3 +41,5 @@ Cheat sheet for skill demos.
     <>
   }
 ```
+
+
