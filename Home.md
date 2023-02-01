@@ -42,4 +42,28 @@ Cheat sheet for skill demos.
   }
 ```
 
+**Frontend** Make a component that fetches JSON data from a remote API (e.g. weather.gov)
+
+```
+function WeatherForecast() {
+  let [shortForecast, setShortForecast] = React.useState("No data yet")
+  let [temp, setTemp] = React.useState("No data yet")
+
+  React.useEffect(() => {
+    fetch('https://api.weather.gov/gridpoints/SEW/114,68/forecast/hourly')
+      .then((response) => response.json())
+      .then((data) => {
+        let firstPeriod = data.properties.periods[0]
+        setShortForecast(firstPeriod.shortForecast)
+        setTemp(firstPeriod.temperature)
+      });
+  })
+
+  return <> 
+    The forecast is: { shortForecast }
+    <br/>
+    The temperature is: { temp } degrees
+  </>
+}
+```
 
