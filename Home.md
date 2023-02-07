@@ -67,7 +67,7 @@ function WeatherForecast() {
 }
 ```
 
-Backend code to serve JSON (works on Glitch, try forking [this](https://glitch.com/~hello-express) , will have to `npm install cors`):
+Backend code to serve JSON (works on Glitch, try forking [this](https://glitch.com/~hello-express), will have to `npm install cors`):
 
 ```
 const express = require('express')
