@@ -67,3 +67,31 @@ function WeatherForecast() {
 }
 ```
 
+Backend code to serve JSON (works on Glitch):
+
+```
+const express = require('express')
+const cors = require("cors") // importing the `cors` package
+const app = express()
+const port = 3000
+
+
+app.use(cors()) // tells Express to use `cors`, and solves the issue
+
+app.get('/', (req, res) => {
+  res.send({"name": "Stephen", 
+            "age": 20,
+            "favoriteColors": [
+                "red",
+                "green",
+                "magenta",
+                "orange"
+            ]})
+})
+
+app.listen(port, () => {
+  console.log(`Example app listening on port ${port}`)
+})
+```
+
+
