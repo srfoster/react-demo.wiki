@@ -94,4 +94,13 @@ app.listen(port, () => {
 })
 ```
 
+Sample JSON (for reference):
 
+```
+{
+  "myPets": [
+    {"name": "Bandit", "type":"cat", "status": "dead"},
+    {"name": "Spices", "type":"cat", "status": "dead"}
+  ]
+}
+```
