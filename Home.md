@@ -155,4 +155,14 @@ function Project(props){
 export default App;
 ```
 
+Sample JSON for the above portfolio site:
+
+```
+{"projects":[
+              {"name":"flashcards", "languages":["js"], "description": "Study Deck"},
+              {"name":"portfolio website", "languages":["js"], "description": "What I have done"},
+              {"name": "cool game", "languages": ["c#"], "description": "This was fun"} 
+           ]}
+```
+
 
