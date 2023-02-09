@@ -104,3 +104,55 @@ Sample JSON (for reference):
   ]
 }
 ```
+
+Sample portfolio website that pulls JSON data from glitch:
+
+```
+import './App.css';
+import * as React from 'react';
+
+function App() {
+  return (
+    <>
+      <Projects/> 
+    </>
+  );
+}
+
+function Projects(){
+    let [data, setData] = React.useState(undefined)
+
+    React.useEffect(() => {
+      fetch('https://amplified-pretty-whippet.glitch.me/')
+        .then((response) => response.json())
+        .then((data) => {
+          setData(data)
+        });
+    })
+
+  return <> 
+      
+    <br/><br/>
+
+    Projects <br/><br/> 
+
+    {data && <Project project={data.projects[0]}/>}
+    {data && <Project project={data.projects[1]}/>}
+    {data && <Project project={data.projects[2]}/>}
+  </>
+}
+
+function Project(props){
+  return <div style={{border: "1px solid black"}}>
+    Name: {props.project.name}
+    <ul>
+      <li>Language: {props.project.languages[0]}</li>
+      <li>Description: {props.project.description}</li>
+    </ul> 
+  </div>
+}
+
+export default App;
+```
+
+
