@@ -1,5 +1,14 @@
 Cheat sheet for skill demos.
 
+**Version Control** Getting your changes out to a github repo:
+
+```
+git add .
+git commit -m "put your meaningful message here"
+git push
+```
+
+
 **Frontend** Create a new React component and render it
 
 ```
