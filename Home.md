@@ -174,4 +174,39 @@ Sample JSON for the above portfolio site:
            ]}
 ```
 
+## Databases
 
+Installation:
+
+```
+sudo apt update
+sudo apt install mysql-server
+```
+
+Logging into the db:
+
+```
+sudo mysql
+```
+
+In MySQL, creating and using a database, and creating a table:
+
+```
+CREATE DATABASE testDB;
+USE testDB;
+CREATE TABLE Persons (
+               PersonID int,
+               LastName varchar(255),
+               FirstName varchar(255),
+               Address varchar(255),
+               City varchar(255)
+               );
+```
+
+In MySQL, inserting and selecting data:
+
+```
+INSERT INTO Persons (PersonID, LastName, FirstName)  VALUES (0, 'Foster', 'Stephen');
+
+SELECT * FROM Persons;
+```
