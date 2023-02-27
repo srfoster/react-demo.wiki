@@ -210,3 +210,30 @@ INSERT INTO Persons (PersonID, LastName, FirstName)  VALUES (0, 'Foster', 'Steph
 
 SELECT * FROM Persons;
 ```
+
+## Database + Express.js = JSON
+
+Sample SQL code:
+
+```
+...
+```
+
+Sample Express.js code:
+
+```
+...
+```
+
+Sample React code:
+
+```
+...
+```
+
+**Can you modify the above to:**
+
+1) Serve a different JSON structure?
+2) Change the styling on how the data is displayed?
+
+
