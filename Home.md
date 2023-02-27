@@ -213,11 +213,7 @@ SELECT * FROM Persons;
 
 ## Database + Express.js = JSON
 
-Sample SQL code:
-
-```
-...
-```
+Sample SQL code (see above).
 
 Sample Express.js code:
 
