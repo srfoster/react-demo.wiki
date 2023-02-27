@@ -222,7 +222,35 @@ Sample SQL code:
 Sample Express.js code:
 
 ```
-...
+const express = require('express')
+const cors = require("cors") // importing the `cors` package
+const app = express()
+const port = 3000
+
+app.use(cors()) // tells Express to use `cors`, and solves the issue
+
+const knex = require('knex')({
+  client: 'mysql',
+  connection: {
+    host : '127.0.0.1',
+    port : 3306,
+    user : 'root',
+    password : 'password',
+    database : 'demo'
+  }
+});
+
+
+
+app.get('/', async (req, res) => {
+  let data = await knex.select('*').from('Persons')
+  res.send(data)
+})
+
+app.listen(port, () => {
+  console.log(`Example app listening on port ${port}`)
+})
+
 ```
 
 Sample React code:
