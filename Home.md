@@ -249,6 +249,13 @@ app.listen(port, () => {
 
 ```
 
+NOTE: On a fresh MySQL installation, you'll have to run a special command in the MySQL prompt to allow Express.js to connect to the database with a name and password.  See this [Stack Overflow post](https://stackoverflow.com/questions/50093144/mysql-8-0-client-does-not-support-authentication-protocol-requested-by-server).  After this, if you want to run the MySQL prompt, you'll have to do it with a slightly different command:
+
+```
+sudo mysql -p
+```
+
+
 Sample React code:
 
 ```
