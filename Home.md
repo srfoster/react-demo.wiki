@@ -256,10 +256,14 @@ sudo mysql -p
 ```
 
 
-Sample React code:
+Sample React code same as above, for consuming JSON from glitch, but your fetch command will use your EC2 instance's IP address instead of a glitch URL...
 
 ```
-...
+fetch('http://EC2-IP-ADDRESS:3000')
+        .then((response) => response.json())
+        .then((data) => {
+          setData(data)
+        });
 ```
 
 **Can you modify the above to:**
